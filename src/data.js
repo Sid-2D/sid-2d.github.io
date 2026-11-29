@@ -32,7 +32,7 @@ export const experiences = [
         highlights: [
           "Powered conversational chat experiences for Jira Service Management across Slack, MS Teams, Portal, Help Center, Widget, and Email (Virtual Service Agent / Assist), driving a 50% increase in resolution rate and 40% CSAT improvement.",
           "Applied AI, LLMs, RAG, and clarifying questions across 20+ languages to deliver smart help at global enterprise scale.",
-          "Collaborated with the Confluence team to enable rich-text editing, copy/paste menu workflows, and LLM-powered AI autocompletes for millions of active Confluence users.",
+          "Collaborated with the Confluence team on frontend rich-text editing, the Atlassian Document Format (ADF) layer, and LLM-powered AI autocompletes for millions of active Confluence users.",
         ],
       },
     ],
@@ -92,13 +92,13 @@ export const projects = [
     linkLabel: "Atlassian Engineering Blog",
   },
   {
-    name: "Copy/Paste Menu & Rich Text Editor",
+    name: "Confluence Frontend & ADF Layer",
     company: "Atlassian · Confluence",
     tag: "250k Users/Site · 300k+ Customers",
     quote:
-      "Built rich-text editing, copy/paste menu workflows, and LLM-powered AI autocompletes in Confluence Cloud—serving millions of active users across 300,000+ Atlassian customers and sites scaling up to 250,000 users.",
-    link: "https://support.atlassian.com/confluence-cloud/docs/",
-    linkLabel: "Confluence Docs",
+      "Worked on Confluence Cloud's frontend rich-text editor, the Atlassian Document Format (ADF) layer, and LLM-powered AI autocompletes—serving millions of active users across 300,000+ customers and sites scaling up to 250,000 users.",
+    link: "https://developer.atlassian.com/cloud/jira/platform/apis/document/version-the-document/",
+    linkLabel: "Atlassian ADF Docs",
   },
   {
     name: "SAP Conversational AI (CAI)",
