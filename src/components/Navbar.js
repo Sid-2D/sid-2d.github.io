@@ -1,35 +1,53 @@
 import { ArrowRightIcon } from "@heroicons/react/solid";
 import React from "react";
+import { profile } from "../data";
 
 export default function Navbar() {
   return (
-    <header className="bg-gray-800 md:sticky top-0 z-10">
-      <div className="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
-        <a className="title-font font-medium text-white mb-4 md:mb-0" href="#/">
-          <a href="#about" className="ml-3 text-xl">
-            Siddharth Chopra
-          </a>
+    <header className="bg-gray-900/95 backdrop-blur border-b border-gray-800 md:sticky top-0 z-20">
+      <div className="container mx-auto flex flex-wrap px-6 py-4 flex-col md:flex-row items-center">
+        <a
+          href="#about"
+          className="title-font font-semibold text-white mb-3 md:mb-0 text-xl tracking-tight hover:text-green-400 transition-colors"
+        >
+          {profile.name}
         </a>
-        <nav className="md:mr-auto md:ml-4 md:py-1 md:pl-4 md:border-l md:border-gray-700	flex flex-wrap items-center text-base justify-center">
-          <a href="#projects" className="mr-5 hover:text-white">
-            My Work
+        <nav className="md:mr-auto md:ml-6 md:py-1 md:pl-6 md:border-l md:border-gray-700 flex flex-wrap items-center text-sm md:text-base justify-center gap-5">
+          <a href="#experience" className="hover:text-white transition-colors">
+            Experience
           </a>
-          <a href="#skills" className="mr-5 hover:text-white">
+          <a href="#projects" className="hover:text-white transition-colors">
+            Products &amp; Work
+          </a>
+          <a href="#community" className="hover:text-white transition-colors">
+            Community
+          </a>
+          <a href="#skills" className="hover:text-white transition-colors">
             Skills
           </a>
-          <a href="#awards" className="mr-5 hover:text-white">
-            Awards
+          <a href="#awards" className="hover:text-white transition-colors">
+            Awards &amp; Education
           </a>
         </nav>
-        <a
-          href="https://www.linkedin.com/in/sid-2d/"
-          className="inline-flex items-center bg-gray-800 border-0 py-1 px-3 focus:outline-none hover:bg-gray-700 rounded text-base mt-4 md:mt-0"
-          target="_blank"
-          rel="noreferrer"
-        >
-          Contact Me
-          <ArrowRightIcon className="w-4 h-4 ml-1" />
-        </a>
+        <div className="flex items-center gap-3 mt-4 md:mt-0">
+          <a
+            href={profile.github}
+            className="inline-flex items-center bg-gray-800 border border-gray-700 py-1.5 px-3 focus:outline-none hover:bg-gray-700 hover:text-white rounded text-sm transition-colors"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub
+          </a>
+          <a
+            href={profile.linkedin}
+            className="inline-flex items-center bg-green-500 text-white border-0 py-1.5 px-4 focus:outline-none hover:bg-green-600 rounded text-sm font-medium transition-colors"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LinkedIn
+            <ArrowRightIcon className="w-4 h-4 ml-1.5" />
+          </a>
+        </div>
       </div>
     </header>
   );

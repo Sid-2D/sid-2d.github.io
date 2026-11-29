@@ -1,54 +1,190 @@
+export const profile = {
+  name: "Siddharth Chopra",
+  shortName: "Siddharth",
+  role: "Senior Software Engineer",
+  company: "Atlassian",
+  location: "Haryana / Delhi NCR, India",
+  headline: "Building AI-powered systems & conversational experiences at scale.",
+  summary:
+    "Senior Software Engineer at Atlassian with 7+ years of experience across Atlassian and SAP Labs India. Currently leading the design to consume millions of Jira Service Management events and power AI-driven issue resolution—with deep experience across LLMs, chat platforms, rich-text editors, and enterprise cloud deployments.",
+  linkedin: "https://www.linkedin.com/in/sid-2d/",
+  github: "https://github.com/Sid-2D",
+};
+
+export const experiences = [
+  {
+    company: "Atlassian",
+    totalDuration: "4 yrs 3 mos",
+    roles: [
+      {
+        title: "Senior Software Engineer",
+        period: "Mar 2026 – Present",
+        location: "Haryana, India",
+        highlights: [
+          "Integrating Jira Service Management (JSM) with AI agents to help teams resolve issues faster than ever.",
+          "Leading the architecture and design to consume millions of JSM events and route relevant context to the AI layer.",
+        ],
+      },
+      {
+        title: "Software Engineer",
+        period: "Sep 2022 – Mar 2026",
+        location: "Delhi, India",
+        highlights: [
+          "Powered conversational chat experiences for Jira Service Management across Slack, MS Teams, Portal, Help Center, Widget, and Email (Virtual Service Agent / Assist), driving a 50% increase in resolution rate and 40% CSAT improvement.",
+          "Applied AI, LLMs, RAG, and clarifying questions across 20+ languages to deliver smart help at global enterprise scale.",
+          "Collaborated with the Confluence team to enable rich-text editing, copy/paste menu workflows, and LLM-powered AI autocompletes for millions of active Confluence users.",
+        ],
+      },
+    ],
+  },
+  {
+    company: "SAP Labs India",
+    totalDuration: "3 yrs 9 mos",
+    roles: [
+      {
+        title: "Associate Developer",
+        period: "Mar 2020 – Apr 2022",
+        location: "Bengaluru, India",
+        highlights: [
+          "Built SAP Central Business Configuration (CBC), the unified deployment hub for S/4HANA Cloud, SuccessFactors, and Ariba.",
+          "Joined shortly after inception and scaled backend, frontend, and database components to support Fortune 500 deployments.",
+        ],
+      },
+      {
+        title: "Scholar",
+        period: "Aug 2018 – Mar 2020",
+        location: "Bengaluru, India",
+        highlights: [
+          "Full-stack developer on SAP Conversational AI (formerly Recast.AI), joining at its inception at SAP.",
+          "Contributed to core product design and development of the enterprise chatbot platform used by Fortune 500 companies.",
+        ],
+      },
+      {
+        title: "Fellowship — SAP Germany",
+        period: "Jun 2019 – Jul 2019",
+        location: "Germany",
+        highlights: [
+          "Won 1st prize at SAP Innovision 2k19 for integrating a conversational chatbot with a process bot (RPA).",
+          "Awarded a fellowship in Germany to showcase the solution to senior SAP leadership.",
+        ],
+      },
+    ],
+  },
+];
+
 export const projects = [
   {
+    name: "Request Resolver (JSM)",
+    company: "Atlassian",
+    tag: "Millions of Events",
     quote:
-      "Working on SAP's One Configuration platform, right from it's inception.",
-    link:
-      "https://blogs.sap.com/2020/11/06/sap-central-business-configuration-collection/",
+      "AI-powered agent in JSM (formerly Rovo Service) powered by an event-driven architecture consuming millions of JSM events and Teamwork Graph context—automating resolution plans across Standard, Premium, and Enterprise tiers (~13% faster resolution speeds).",
+    link: "https://support.atlassian.com/jira-service-management-cloud/docs/explore-request-resolvers-capabilities/",
+    linkLabel: "Atlassian Docs",
+  },
+  {
+    name: "Virtual Service Agent & Assist (JSM)",
+    company: "Atlassian",
+    tag: "50% Resolution Lift · 20+ Languages",
+    quote:
+      "Unified AI conversational support across 6 channels (Slack, MS Teams, Help Center, Portal, Widget, Email) and 20+ languages—delivering a 50% increase in resolution rate and 40% CSAT improvement via RAG, hybrid search, and real-time streaming.",
+    link: "https://www.atlassian.com/blog/how-we-build/automating-customer-support-with-jsm-virtual-agent",
+    linkLabel: "Atlassian Engineering Blog",
+  },
+  {
+    name: "Copy/Paste Menu & Rich Text Editor",
+    company: "Atlassian · Confluence",
+    tag: "250k Users/Site · 300k+ Customers",
+    quote:
+      "Built rich-text editing, copy/paste menu workflows, and LLM-powered AI autocompletes in Confluence Cloud—serving millions of active users across 300,000+ Atlassian customers and sites scaling up to 250,000 users.",
+    link: "https://support.atlassian.com/confluence-cloud/docs/",
+    linkLabel: "Confluence Docs",
+  },
+  {
+    name: "SAP Conversational AI (CAI)",
+    company: "SAP Labs India",
+    tag: "Fortune 500 Scale",
+    quote:
+      "Enterprise end-to-end chatbot platform (formerly Recast.AI) for training, building, and deploying conversational AI assistants—built from inception at SAP for Fortune 500 companies.",
+    link: "https://help.sap.com/viewer/product/SAP_CONVERSATIONAL_AI/latest/en-US",
+    linkLabel: "SAP Help Portal",
+  },
+  {
     name: "Central Business Configuration",
-    description: "SAP"
-  },
-  {
-    quote: "Played a role in design and development of SAP's chatbot platform.",
-    link: "https://cai.tools.sap/",
-    name: "SAP Conversational AI",
-    description: "SAP"
-  },
-  {
+    company: "SAP Labs India",
+    tag: "Enterprise Cloud",
     quote:
-      "Created a website which parsed cumbersome PDFs to show result data and rankings in a neat and clean format.",
+      "SAP's One Configuration platform for centralized deployment of S/4HANA Cloud, SuccessFactors, and Ariba—built from inception to Fortune 500 enterprise scale.",
+    link: "https://blogs.sap.com/2020/11/06/sap-central-business-configuration-collection/",
+    linkLabel: "SAP Blog",
+  },
+  {
+    name: "Outcome — IPU Results",
+    company: "Open Source · Founder",
+    tag: "400k+ Views",
+    quote:
+      "Ad-free, open-source single-page web app parsing IP University PDFs to display college/university rankings and downloadable reports—reaching ~400,000 organic page views.",
     link: "https://github.com/Sid-2D/Outcome-IPU",
-    name: "Outcome",
-    description: "Built in College"
-  }
+    linkLabel: "GitHub Repo",
+  },
+];
+
+export const community = [
+  {
+    title: "Redefining System of Work with AI, Chaos Engineering & Hero Agents",
+    event: "Atlassian Community Faridabad",
+    description:
+      "Co-presented with Ishan Arora (JSM team at Atlassian) to 200+ community members, sharing a first hands-on look at upcoming Hero Agents in Jira Service Management and how AI agents transform service workflows.",
+    link: "https://ace.atlassian.com/events/details/atlassian-faridabad-presents-redefining-system-of-work-with-ai-chaos-engineering-and-hero-agents/",
+    linkLabel: "View Event",
+  },
+];
+
+export const skills = [
+  "AI & LLMs",
+  "Event-Driven Architecture",
+  "Java & Spring Boot",
+  "JavaScript / TypeScript",
+  "React.js",
+  "Node.js",
+  "SQL & MongoDB",
+  "Docker",
+  "Microservices",
+  "Conversational AI",
 ];
 
 export const awards = [
   {
-    quote: "I can reverse a linked list!",
-    image: "./AlgoExpert.png",
-    name: "AlgoExpert",
-    description: "Solved over 100 questions"
-  },
-  {
-    quote: "Hackathon@SAP",
+    quote: "1st Prize — Chatbot + RPA Integration",
     image: "./InnoVision.png",
     name: "SAP Innovision 2k19",
-    description: "Won a fellowship in Germany"
+    description: "Won a fellowship to Germany to showcase to senior SAP leadership",
   },
   {
     quote: "Team Player",
     image: "./Team.png",
-    name: "Quarterly Award",
-    description: "For getting things done"
-  }
+    name: "Quarterly Award @ SAP",
+    description: "Recognized for execution and getting things done",
+  },
+  {
+    quote: "I can reverse a linked list!",
+    image: "./AlgoExpert.png",
+    name: "AlgoExpert",
+    description: "Solved over 100 algorithmic problems",
+  },
 ];
 
-export const skills = [
-  "JavaScript",
-  "React",
-  "Java",
-  "Node",
-  "SQL",
-  "Docker",
-  "Mongo"
+export const education = [
+  {
+    institution: "Birla Institute of Technology and Science (BITS), Pilani",
+    degree: "Master of Technology (M.Tech), Software Engineering",
+    period: "2018 – 2020",
+    note: "Sponsored by SAP",
+  },
+  {
+    institution: "Netaji Subhas University of Technology, East Campus",
+    degree: "B.Tech, Computer Science and Engineering",
+    period: "2014 – 2018",
+    note: "Formerly Ambedkar Institute of Advanced Communication Technologies and Research",
+  },
 ];
