@@ -19,6 +19,9 @@ export default function Navbar() {
           <a href="#projects" className="hover:text-white transition-colors">
             Products &amp; Work
           </a>
+          <a href="#apps" className="hover:text-white transition-colors">
+            Apps &amp; Games
+          </a>
           <a href="#community" className="hover:text-white transition-colors">
             Community
           </a>

@@ -129,6 +129,42 @@ export const projects = [
   },
 ];
 
+export const apps = [
+  {
+    name: "GhostDrop",
+    kind: "Web App",
+    image: "./apps/ghostdrop.jpg",
+    imageAlt: "GhostDrop home screen with a drop area for files and a box to enter a code",
+    description:
+      "Send files straight from one device to another with a link or a short code. No accounts, nothing uploaded to a server, and interrupted transfers pick up where they stopped.",
+    tech: ["WebRTC", "Peer-to-peer", "WebSockets"],
+    link: "https://ghostdrop.sidplay.dev/",
+    linkLabel: "Open GhostDrop",
+  },
+  {
+    name: "Upwell",
+    kind: "Game",
+    image: "./apps/upwell.jpg",
+    imageAlt: "Upwell gameplay: a small glowing creature climbing a dark well between green anchors",
+    description:
+      "A one-finger climbing game. Drag back and let go to fling yourself up the well, chain bounces to build your multiplier, and stay ahead of the Murk rising below.",
+    tech: ["JavaScript", "HTML Canvas"],
+    link: "https://upwell.sidplay.dev/",
+    linkLabel: "Play Upwell",
+  },
+  {
+    name: "Lord of the Physics",
+    kind: "Game",
+    image: "./apps/lord-of-the-physics.jpg",
+    imageAlt: "Lord of the Physics menu with a pendulum, a spring, a Newton's cradle and a crate on a ramp",
+    description:
+      "A puzzle game where you bend gravity, friction and bounce to solve each level. First built in 2016, now redesigned with 25 levels, interactive lessons and a sandbox.",
+    tech: ["TypeScript", "Phaser", "Box2D"],
+    link: "https://github.com/Sid-2D/LordOfThePhysics",
+    linkLabel: "View on GitHub",
+  },
+];
+
 export const community = [
   {
     title: "Redefining System of Work with AI, Chaos Engineering & Hero Agents",
