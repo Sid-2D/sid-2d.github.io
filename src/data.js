@@ -151,6 +151,7 @@ export const apps = [
     tech: ["JavaScript", "HTML Canvas"],
     link: "https://upwell.sidplay.dev/",
     linkLabel: "Play Upwell",
+    github: "https://github.com/Sid-2D/upwell",
   },
   {
     name: "Lord of the Physics",
