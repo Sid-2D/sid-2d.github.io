@@ -18,12 +18,9 @@ export default function Apps() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {apps.map((app) => (
-            <a
+            <div
               key={app.name}
-              href={app.link}
-              target="_blank"
-              rel="noreferrer"
-              className="group flex flex-col bg-gray-800/50 border border-gray-800 hover:border-green-500/50 hover:bg-gray-800 rounded-xl overflow-hidden transition-all"
+              className="group relative flex flex-col bg-gray-800/50 border border-gray-800 hover:border-green-500/50 hover:bg-gray-800 rounded-xl overflow-hidden transition-all"
             >
               <img
                 src={app.image}
@@ -36,7 +33,15 @@ export default function Apps() {
               <div className="flex flex-col flex-grow p-6">
                 <div className="flex items-center justify-between gap-2 mb-1">
                   <h3 className="title-font text-xl font-semibold text-white group-hover:text-green-400 transition-colors">
-                    {app.name}
+                    {/* Stretched link: makes the whole card open the app */}
+                    <a
+                      href={app.link}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="after:absolute after:inset-0"
+                    >
+                      {app.name}
+                    </a>
                   </h3>
                   <ExternalLinkIcon className="w-4 h-4 text-gray-500 group-hover:text-green-400 transition-colors flex-shrink-0" />
                 </div>
@@ -48,14 +53,27 @@ export default function Apps() {
                 </p>
                 <div className="mt-auto pt-6">
                   <div className="pt-4 border-t border-gray-700/60 flex items-center justify-between text-xs font-medium text-green-400">
-                    <span>{app.linkLabel}</span>
-                    <span className="group-hover:translate-x-1 transition-transform">
-                      &rarr;
+                    <span>
+                      {app.linkLabel}{" "}
+                      <span className="inline-block group-hover:translate-x-1 transition-transform">
+                        &rarr;
+                      </span>
                     </span>
+                    {app.github && (
+                      <a
+                        href={app.github}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`${app.name} on GitHub`}
+                        className="relative z-10 -my-2 py-2 pl-3 text-gray-400 hover:text-white transition-colors"
+                      >
+                        GitHub
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>
-            </a>
+            </div>
           ))}
         </div>
       </div>

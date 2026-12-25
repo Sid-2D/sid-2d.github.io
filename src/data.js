@@ -160,8 +160,9 @@ export const apps = [
     description:
       "A puzzle game where you bend gravity, friction and bounce to solve each level. First built in 2016, now redesigned with 25 levels, interactive lessons and a sandbox.",
     tech: ["TypeScript", "Phaser", "Box2D"],
-    link: "https://github.com/Sid-2D/LordOfThePhysics",
-    linkLabel: "View on GitHub",
+    link: "https://loftp.sidplay.dev/",
+    linkLabel: "Play Lord of the Physics",
+    github: "https://github.com/Sid-2D/LordOfThePhysics",
   },
 ];
 
